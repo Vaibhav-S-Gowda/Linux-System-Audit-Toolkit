@@ -1,2 +1,8 @@
 # Linux-System-Audit-Toolkit
-When a computer slows down or a command fails, useful clues are scattered across memory readings, disk usage, user details, and process lists. Collecting those clues by hand makes it harder to show what happened or how you investigated it.
+
+> A reusable system snapshot that you can regenerate with one command to inspect kernel, uptime, memory, filesystems, identity, and processes.
+
+> A privacy-aware report flow that writes live machine details to ignored, owner-only files while preserving command errors in reports/errors.log.
+
+> A public portfolio repository that shows a sanitized sample, focused commits, a merged pull request, and the annotated v1.0.0 release tag.
+
