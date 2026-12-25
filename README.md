@@ -6,3 +6,4 @@
 
 > A public portfolio repository that shows a sanitized sample, focused commits, a merged pull request, and the annotated v1.0.0 release tag.
 
+![design-preview](./system-design.svg)
