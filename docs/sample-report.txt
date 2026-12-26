@@ -1,0 +1,26 @@
+Linux System Audit Report
+Generated: 2026-12-25 12:00:00 UTC
+
+== Kernel and OS ==
+Linux demo-host [sanitized kernel and architecture details]
+[OK]
+
+== Uptime ==
+[sanitized uptime and load information]
+[OK]
+
+== Memory in MB ==
+[sanitized memory table]
+[OK]
+
+== Filesystems ==
+[sanitized filesystem table]
+[OK]
+
+== User and groups ==
+uid=1000(demo-user) gid=1000(demo-user) groups=1000(demo-user)
+[OK]
+
+== Processes ==
+[sanitized process table]
+[OK]
